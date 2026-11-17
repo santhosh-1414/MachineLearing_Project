@@ -1,4 +1,4 @@
-# Assignment 3: Bank Loan Approval Prediction
+# ML Project: Bank Loan Approval Prediction
 
 This project applies traditional machine learning to the practical problem of predicting whether a loan application will be approved. It compares a Random Forest classifier with a Support Vector Machine (SVM), using customer, loan, and credit-history attributes.
 
